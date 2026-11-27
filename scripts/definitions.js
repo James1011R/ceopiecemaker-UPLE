@@ -4437,6 +4437,16 @@ MOVES = [{
    "symbol2": "\u25ef",
    "hide": true
  }, {
+   "id": "invitelink",
+   "cat": "fracturedcustom",
+   "name": "discordinvite",
+   "long": "z]",
+   "text": "https://discord.gg/AnMDB69zyu (do not make a piece with this ability!)",
+   "color": [120,50,242],
+   "color3": [255,255,255],
+   "symbol1": "\u{1f517}",
+   "hide": true
+ }, {
    "id": "Ω1",
    "cat": "annihilated",
    "name": "removethisability",
