@@ -288,6 +288,12 @@ svg. {
 #action svg.fracturedcustom.active, .moves.gallery svg.fracturedcustom.active {
   box-shadow: 0px 0px 0px 3px rgb(0, 101, 204), 0px 0px 0px 5px rgb(0, 67, 136);
 }
+#action svg.watersoup, .moves.gallery svg.watersoup {
+  box-shadow: 0px 0px 0px 3px rgb(0, 255, 255), 0px 0px 0px 5px rgb(0, 204, 204);
+}
+#action svg.watersoup.active, .moves.gallery svg.watersoup.active {
+  box-shadow: 0px 0px 0px 3px rgb(0, 204, 204), 0px 0px 0px 5px rgb(0, 136, 136);
+}
 #action svg.annihilated, .moves.gallery svg.annihilated {
   box-shadow: 0px 0px 0px 3px rgb(0, 0, 0), 0px 0px 0px 5px rgb(0, 0, 0);
 }
@@ -520,6 +526,15 @@ div.passives{
 #action.showfractured .fracturedcustom {
   display: block;
 }
+#action .watersoup {
+  display: none;
+}
+#action.show .watersoup {
+  display: none;
+}
+#action.showfractured .watersoup {
+  display: block;
+}
 #action .annihilated {
   display: none;
 }
@@ -551,6 +566,12 @@ div.passives{
   display: none;
 }
 .moves.gallery.showfractured svg.fracturedcustom {
+  display: block;
+}
+.moves.gallery svg.watersoup {
+  display: none;
+}
+.moves.gallery.showfractured svg.watersoup {
   display: block;
 }
 .moves.gallery svg.annihilated {
