@@ -4391,6 +4391,19 @@ MOVES = [{
    "symbol2": "\uf0e6",
    "hide": true
  }, {
+   "id": "wsoup",
+   "cat": "watersoup",
+   "name": "watersoupyum",
+   "text": "Water Soup (tastee, yum)",
+   "color": [0,127,255],
+   "color3": [0,127,255],
+   "color4": [0,0,255],
+   "color5": [127,64,0],
+   "symbol1": "\u23fa",
+   "symbol2": "\u{1f7e1}\ufe0e",
+   "symbol3": "\uf0e4",
+   "hide": true
+ }, {
    "id": "keygate",
    "cat": "fracturedcustom",
    "name": "keygate",
