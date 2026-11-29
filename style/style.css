@@ -300,6 +300,12 @@ svg. {
 #action svg.annihilated.active, .moves.gallery svg.annihilated.active {
   box-shadow: 0px 0px 0px 3px rgb(64, 0, 127), 0px 0px 0px 5px rgb(0, 0, 0);
 }
+#action svg.annihilatedcustom, .moves.gallery svg.annihilatedcustom {
+  box-shadow: 0px 0px 0px 3px rgb(0, 0, 0), 0px 0px 0px 5px rgb(0, 0, 0);
+}
+#action svg.annihilatedcustom.active, .moves.gallery svg.annihilatedcustom.active {
+  box-shadow: 0px 0px 0px 3px rgb(64, 0, 255), 0px 0px 0px 5px rgb(0, 0, 0);
+}
 #action svg.event, .moves.gallery svg.event {
   box-shadow: 0px 0px 0px 3px rgb(127, 127, 255), 0px 0px 0px 5px rgb(101, 101, 204);
 }
@@ -544,6 +550,15 @@ div.passives{
 #action.showannihilated .annihilated {
   display: block;
 }
+#action .annihilatedcustom {
+  display: none;
+}
+#action.show .annihilatedcustom {
+  display: none;
+}
+#action.showannihilated .annihilatedcustom {
+  display: block;
+}
 .moves.gallery svg.scenario {
   display: none;
 }
@@ -578,6 +593,12 @@ div.passives{
   display: none;
 }
 .moves.gallery.showannihilated svg.annihilated {
+  display: block;
+}
+.moves.gallery svg.annihilatedcustom {
+  display: none;
+}
+.moves.gallery.showannihilated svg.annihilatedcustom {
   display: block;
 }
 .cost + div > ul {
