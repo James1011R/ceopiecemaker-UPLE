@@ -4499,11 +4499,11 @@ MOVES = [{
    "id": "Ωc",
    "cat": "annihilatedcustom",
    "name": "customminus1",
-   "text": "Custom Ability -1",
+   "text": "Custom Ability &#8208;1",
    "color": [0,0,0],
    "color2": [0,0,0],
    "color3": [255,0,0],
-   "symbol1": "-1",
+   "symbol1": "\u002d\u0031",
    "hide": true
  }, {
    "id": "c1",
