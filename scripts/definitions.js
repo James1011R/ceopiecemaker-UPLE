@@ -4496,6 +4496,16 @@ MOVES = [{
    "symbol2": "you've gone too far",
    "hide": true
  }, {
+   "id": "Ωc",
+   "cat": "annihilatedcustom",
+   "name": "customminus1",
+   "text": "Custom Ability -1",
+   "color": [0,0,0],
+   "color2": [0,0,0],
+   "color3": [255,0,0],
+   "symbol1": "-1",
+   "hide": true
+ }, {
    "id": "c1",
    "cat": "custom",
    "name": "custom1",
