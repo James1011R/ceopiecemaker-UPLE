@@ -119,6 +119,7 @@ for (var i = 0; i < MOVES.length; i++) {
   if (MOVES[i].cat == "watersoup") className += " watersoup";
   if (MOVES[i].cat == "annihilated") className += " annihilated";
   if (MOVES[i].cat == "annihilatedcustom") className += " annihilatedcustom";
+  if (MOVES[i].cat == "nonexistent") className += " nonexistent";
   if (MOVES[i].cat == "event") className += " event";
   if (MOVES[i].hide) className += " hide";
     $(".moves").append(makeSVGTagContent("svg", {
