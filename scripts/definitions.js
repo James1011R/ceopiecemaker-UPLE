@@ -4496,6 +4496,26 @@ MOVES = [{
    "symbol2": "you've gone too far",
    "hide": true
  }, {
+   "id": "Ω4",
+   "cat": "annihilated",
+   "name": "xothadurshasseenyou",
+   "text": "xothadurs has seen you...",
+   "color": [255,0,0],
+   "color2": [0,0,0],
+   "color3": [255,210,0],
+   "symbol1": "\u{1f608}\ufe0e",
+   "hide": true
+ }, {
+   "id": "Ω5",
+   "cat": "annihilated",
+   "name": "riftdemon",
+   "text": "(Magic) Summon RiftDemon.",
+   "color": [64,0,127],
+   "color2": [255,255,255],
+   "color3": [0,0,0],
+   "symbol1": "\uec22",
+   "hide": true
+ }, {
    "id": "Ωc",
    "cat": "annihilatedcustom",
    "name": "customminus1",
@@ -4504,6 +4524,15 @@ MOVES = [{
    "color2": [0,0,0],
    "color3": [255,0,0],
    "symbol1": "\u2212\u0031",
+   "hide": true
+ }, {
+   "id": "ΩΩ",
+   "cat": "nonexistent",
+   "name": "missingno",
+   "text": "Ị̶̙̞͚͔̙̗̱͍̀͂̈́̎n̷̢̧̤̣̘͙̜̦̙̟̘͍̺͖̬͛͗̂͝v̸̜͉̼̟̜̭͗a̷̛̛̝̞̠͖̭̓͑̔̋̆͂̌̏̊̑͝ͅl̷͔̘̹͎͈̰̗̯̜̾͛̓͐̏͐̓̓̐̈́̋̔́̈́͜ͅī̶̝͖̖̝͙̞͎̼̐̆̂̊̓̑̀̀́̎̊̓̚͜͝d̷̨̧̢̛̬͖͈̟͈̫͚͎̞͂̑͆̂̾̕ ̶̭̻̂̒Ä̴͍͚̗̰̪͙̤̟̲́͌͒̿͜b̷̡̛͕͇̼̦̬̈́̍͌̍͐̓́ͅȋ̷̯͖̫̣̟̥̳͕͑͒̌̈͂̃l̴̹͓̜̼̤͗̑̿͊̍́̉̒i̶̧͍͕̣͔̹̪͓͂̈̂͑̔̄͌͂͋̉̓̋͆̇͝ţ̴̧̭̘̰̖̼͙̀͛͒̔̎̃͌̀́͛̒̕y̸͉͖̓͒̽͐̎̄̊͐̇̀̕͝͠ͅ",
+   "nobox": [true],
+   "color3": [0,0,0],
+   "symbol1": "҉̵̗͈̺̰̻̣̮͓͌̉̀͛͠ ̷̡̛̪̲̤̖̳͈̺̘̝̬̟̬͇͎̊̀̿̓́̌̑͘͝͝ͅ҉̸̝͉͈̤̻̓͗̂͊̄̔̏͗́̿̊̄̕ ̶̦̫̬̥̞͖͓̝͚̘͖̼͔̏́̂́̉̒̇̍̏ͅ҉̴̧̜̍̿́̌̑̃̏ ̶̯̌͝҉̸̫̗̻̍͆̆̈̓̍̑̚͝ ̷̡̡̲͔͉͚̪̼̪̮̮͕̳͇̮̦͛̈́̇҉̸̡̗̠̖̀̈́͗̅͋̅̓̎͐͆̀̚",
    "hide": true
  }, {
    "id": "c1",
@@ -4687,15 +4716,6 @@ MOVES = [{
    "symbol1": "\u2b1a",
    "symbol2": "4",
    "hide": true
- }, {
-    "id": "moonfox",
-    "cat": "custom",
-    "name": "custommoonfox",
-    "long": "z]",
-    "text": "Moonfox (Do not click!)",
-    "color": [253,117,34],
-    "symbol1": "\ue9f9",
-    "hide": true
   }, {
     "id": "threesymboltest",
     "cat": "custom",
@@ -4721,15 +4741,6 @@ MOVES = [{
     "color3": [0,0,0],
     "symbol1": "\uf800",
     "hide": true
- }, {
-   "id": "0000",
-   "cat": "custom",
-   "name": "elvacio",
-   "long": "z]",
-   "text": "null",
-   "nobox": true,
-   "symbol1": "\u0000",
-   "hide": true
  }];
 
 /* Self reminder
