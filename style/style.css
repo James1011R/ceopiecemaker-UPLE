@@ -307,10 +307,10 @@ svg. {
   box-shadow: 0px 0px 0px 3px rgb(64, 0, 255), 0px 0px 0px 5px rgb(0, 0, 0);
 }
 #action svg.nonexistent, .moves.gallery svg.nonexistent {
-  box-shadow: 0px 0px 0px 3px rgb(0, 0, 0), 0px 0px 0px 5px rgb(0, 0, 0);
+  box-shadow: 0px 0px 0px 3px rgb(64, 0, 255), 0px 0px 0px 5px rgb(255, 0, 0);
 }
 #action svg.nonexistent.active, .moves.gallery svg.nonexistent.active {
-  box-shadow: 0px 0px 0px 3px rgb(64, 0, 127), 0px 0px 0px 5px rgb(0, 0, 0);
+  box-shadow: 0px 0px 0px 3px rgb(255, 0, 0), 0px 0px 0px 5px rgb(255, 0, 0);
 }
 #action svg.event, .moves.gallery svg.event {
   box-shadow: 0px 0px 0px 3px rgb(127, 127, 255), 0px 0px 0px 5px rgb(101, 101, 204);
