@@ -245,6 +245,10 @@ $("#action svg.annihilatedcustom").on("dblclick taphold", function() {
   cusLoadEdit(this.classList[0]);
 });
 
+$("#action svg.nonexistent").on("dblclick taphold", function() {
+  cusLoadEdit(this.classList[0]);
+});
+
 function cusLoadEdit(moves) {
   //declare every parameter because lolfunctions
   var elm, col, tex, sy1, sy2, sy3, box, c11, c12, c13, c21, c22, c23, c31, c32, c33, c41, c42, c43, c51, c52, c53, cid = MOVES[SMOVE[moves]].id, nobox;
