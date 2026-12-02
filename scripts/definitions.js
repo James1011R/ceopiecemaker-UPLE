@@ -4197,7 +4197,7 @@ MOVES = [{
    "id": "w5",
    "cat": "fractured",
    "name": "xothadurs",
-   "text": "Xothadurs",
+   "text": "xothadurs",
    "color": [0,0,0],
    "color2": [0,0,0],
    "color3": [255,210,0],
