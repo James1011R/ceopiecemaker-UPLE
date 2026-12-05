@@ -279,9 +279,9 @@ function cusLoadEdit(moves) {
     c51 = $("#color51").val(col[4][0]);
     c52 = $("#color52").val(col[4][1]);
     c53 = $("#color53").val(col[4][2]);
-    c61 = $("#color61").val(col[4][0]);
-    c62 = $("#color62").val(col[4][1]);
-    c63 = $("#color63").val(col[4][2]);
+    c61 = $("#color61").val(col[5][0]);
+    c62 = $("#color62").val(col[5][1]);
+    c63 = $("#color63").val(col[5][2]);
     //Update
     $("[type=checkbox]").prop("checked", false); //uncheck boxes
     $(".cusmodal input").prop("disabled", false); //undisable inputs
@@ -1041,7 +1041,7 @@ function toJSON(a) {
     };
   });
   var tmp = a,
-    tmz = a.match(/^.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?$/mg);
+    tmz = a.match(/^.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?,.*?$/mg);
   if (tmz) _.forEach(tmz, function(t) {
     a = t;
     var id = pe("string");
