@@ -86,7 +86,7 @@ function createColors(m) {
 function makeRule(m) {
   var rule = ".",
     usedColors = createColors(m);
-  var merge = (m.symbol1 || "") + (m.symbol2 || "")  + (m.symbol3 || "");
+  var merge = (m.symbol1 || "") + (m.symbol2 || "") + (m.symbol3 || ""); + (m.symbol4 || "");
   rule += m.name;
   rule += "::before{";
   rule += "border:2px solid rgb(" + usedColors[0] + ");";
@@ -251,7 +251,7 @@ $("#action svg.nonexistent").on("dblclick taphold", function() {
 
 function cusLoadEdit(moves) {
   //declare every parameter because lolfunctions
-  var elm, col, tex, sy1, sy2, sy3, box, c11, c12, c13, c21, c22, c23, c31, c32, c33, c41, c42, c43, c51, c52, c53, cid = MOVES[SMOVE[moves]].id, nobox;
+  var elm, col, tex, sy1, sy2, sy3, sy4, box, c11, c12, c13, c21, c22, c23, c31, c32, c33, c41, c42, c43, c51, c52, c53, c61, c62, c63, cid = MOVES[SMOVE[moves]].id, nobox;
   //Load every parameters
   cusLoadCustom(moves);
   function cusLoadCustom(moves) {
@@ -261,6 +261,7 @@ function cusLoadEdit(moves) {
     sy1 = $("#symbol1").val(elm.symbol1);
     sy2 = $("#symbol2").val(elm.symbol2);
     sy3 = $("#symbol3").val(elm.symbol3);
+    sy4 = $("#symbol4").val(elm.symbol4);
     box = $("#nobox").prop("disabled", elm.nobox);
     c11 = $("#color11").val(col[0][0]);
     c12 = $("#color12").val(col[0][1]);
@@ -277,17 +278,22 @@ function cusLoadEdit(moves) {
     c51 = $("#color51").val(col[4][0]);
     c52 = $("#color52").val(col[4][1]);
     c53 = $("#color53").val(col[4][2]);
+    c61 = $("#color61").val(col[4][0]);
+    c62 = $("#color62").val(col[4][1]);
+    c63 = $("#color63").val(col[4][2]);
     //Update
     $("[type=checkbox]").prop("checked", false); //uncheck boxes
     $(".cusmodal input").prop("disabled", false); //undisable inputs
     nobox = $("#nobox").prop("checked", elm.nobox);
 
     $("[id^=color1],[id^=color2]").prop("disabled", elm.nobox);
-    //$(".giant").text(sy1.val() + sy2.val()+ sy3.val()); //update content
+    //$(".giant").text(sy1.val() + sy2.val() + sy3.val() + sy4.val()); //update content
     //$(".giant").css("border-color", "rgb(" + c11.val() + "," + c12.val() + "," + c13.val() + ")"); //update c1
     //$(".giant").css("background", "rgb(" + c21.val() + "," + c22.val() + "," + c23.val() + ")"); //update c2
     //$(".giant").css("color", "rgb(" + c31.val() + "," + c32.val() + "," + c33.val() + ")"); //update c3
     //$(".giant").css("color", "rgb(" + c41.val() + "," + c42.val() + "," + c43.val() + ")"); //update c4
+    //$(".giant").css("color", "rgb(" + c51.val() + "," + c52.val() + "," + c53.val() + ")"); //update c5
+    //$(".giant").css("color", "rgb(" + c61.val() + "," + c62.val() + "," + c63.val() + ")"); //update c6
     loadMove(elm);
     updateCustom();
   }
@@ -335,6 +341,7 @@ function cusLoadEdit(moves) {
       config.color3 = "rgb(" + c31.val() + "," + c32.val() + "," + c33.val() + ")"; //update c3
       config.color4 = "rgb(" + c41.val() + "," + c42.val() + "," + c43.val() + ")"; //update c4
       config.color5 = "rgb(" + c51.val() + "," + c52.val() + "," + c53.val() + ")"; //update c5
+      config.color6 = "rgb(" + c61.val() + "," + c62.val() + "," + c63.val() + ")"; //update c6
       updateCustom();
     }
     // todo: rewrite all of these into svg
@@ -353,6 +360,7 @@ function cusLoadEdit(moves) {
         config.symbol1 = sy1.val();
         config.symbol2 = sy2.val();
         config.symbol3 = sy3.val();
+        config.symbol4 = sy4.val();
         updateCustom();
       }
     }
@@ -373,9 +381,11 @@ function cusLoadEdit(moves) {
       color3: [parseInt(c31.val(), 10), parseInt(c32.val(), 10), parseInt(c33.val(), 10)],
       color4: [parseInt(c41.val(), 10), parseInt(c42.val(), 10), parseInt(c43.val(), 10)],
       color5: [parseInt(c51.val(), 10), parseInt(c52.val(), 10), parseInt(c53.val(), 10)],
+      color6: [parseInt(c61.val(), 10), parseInt(c62.val(), 10), parseInt(c63.val(), 10)],
       symbol1: sy1.val(),
       symbol2: sy2.val(),
       symbol3: sy3.val(),
+      symbol4: sy4.val(),
       nobox: $("#nobox")[0].checked
     };
     $(".cusmodal input").off("click keyup");
@@ -943,7 +953,7 @@ function toCSV() {
   _.forEach(Object.keys(DATA.custom), function(id) {
     var SDATA = DATA.custom[id];
     // var colorString = [].concat(SDATA.color, SDATA.color2, SDATA.color3, SDATA.color4, SDATA.color5).map(x => (256+x).toString(16).slice(1)).join("");
-    csv += [ep(SDATA.id), ep(SDATA.text), ep(SDATA.symbol1), ep(SDATA.symbol2), ep(SDATA.color), ep(SDATA.color2), ep(SDATA.color3), ep(SDATA.color4), ep(SDATA.nobox), ep(SDATA.symbol3), ep(SDATA.color5)] + "\n";
+    csv += [ep(SDATA.id), ep(SDATA.text), ep(SDATA.symbol1), ep(SDATA.symbol2), ep(SDATA.color), ep(SDATA.color2), ep(SDATA.color3), ep(SDATA.color4), ep(SDATA.nobox), ep(SDATA.symbol3), ep(SDATA.color5), ep(SDATA.symbol4), ep(SDATA.color6)] + "\n";
   });
   return csv;
 }
@@ -1046,7 +1056,9 @@ function toJSON(a) {
       color4: pe("color"),
       nobox: pe("boolean"),
       symbol3: pe("character"),
-      color5: pe("color")
+      color5: pe("color"),
+      symbol4: pe("character"),
+      color6: pe("color")
     };
   });
   a = tmp;
