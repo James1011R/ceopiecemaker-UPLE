@@ -4746,7 +4746,7 @@ MOVES = [{
     "symbol1": "\u{1fb71}",
     "symbol2": "\u{1fb72}",
     "symbol3": "\u{1fb73}",
-    "symbol4": "\u{1fb74},
+    "symbol4": "\u{1fb74}",
     "hide": true
  }, {
     "id": "fontversionindicator",
