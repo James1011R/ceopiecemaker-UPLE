@@ -4731,6 +4731,23 @@ MOVES = [{
     "symbol2": "\u{1fb72}",
     "symbol3": "\u{1fb73}",
     "hide": true
+  }, {
+    "id": "foursymboltest",
+    "cat": "custom",
+    "name": "customfoursymboltest",
+    "long": "z]",
+    "text": "Custom ability with four symbols. (why would anyone need four symbols?!?!)",
+    "color": [0,0,0],
+    "color2": [255,255,255],
+    "color3": [255,0,0],
+    "color4": [0,255,0],
+    "color5": [0,0,255],
+    "color6": [255,255,0],
+    "symbol1": "\u{1fb71}",
+    "symbol2": "\u{1fb72}",
+    "symbol3": "\u{1fb73}",
+    "symbol4": "\u{1fb74}",
+    "hide": true
  }, {
     "id": "fontversionindicator",
     "cat": "custom",
