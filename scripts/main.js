@@ -371,6 +371,9 @@ function cusLoadEdit(moves) {
     if (this.id == "unicode") {
       if (this.checkValidity() && this.value) $("#uniprev").val(String.fromCodePoint(parseInt($(this).val(), 16)));
     }
+    if (this.id == "uniprev") {
+      if (this.value) $("#unicode").val($(this).val().codePointAt().toString(16).toUpperCase());
+    }
   });
   $(".cusmodal .moves svg").click(function() {
     cusLoadCustom(this.classList[0]);
