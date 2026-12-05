@@ -78,7 +78,8 @@ function createColors(m) {
     m.color2 || tintColor || [255, 255, 255],
     m.color3 || m.color || [0, 0, 0],
     m.color4 || m.color3 || m.color || [0, 0, 0],
-    m.color5 || m.color4 || m.color3 || m.color || [0, 0, 0]
+    m.color5 || m.color4 || m.color3 || m.color || [0, 0, 0],
+    m.color6 || m.color5 || m.color4 || m.color3 || m.color || [0, 0, 0]
   ]);
 }
 
@@ -955,7 +956,7 @@ function toCSV() {
   });
   _.forEach(Object.keys(DATA.custom), function(id) {
     var SDATA = DATA.custom[id];
-    // var colorString = [].concat(SDATA.color, SDATA.color2, SDATA.color3, SDATA.color4, SDATA.color5).map(x => (256+x).toString(16).slice(1)).join("");
+    // var colorString = [].concat(SDATA.color, SDATA.color2, SDATA.color3, SDATA.color4, SDATA.color5, SDATA.color6).map(x => (256+x).toString(16).slice(1)).join("");
     csv += [ep(SDATA.id), ep(SDATA.text), ep(SDATA.symbol1), ep(SDATA.symbol2), ep(SDATA.color), ep(SDATA.color2), ep(SDATA.color3), ep(SDATA.color4), ep(SDATA.nobox), ep(SDATA.symbol3), ep(SDATA.color5), ep(SDATA.symbol4), ep(SDATA.color6)] + "\n";
   });
   return csv;
