@@ -4743,10 +4743,10 @@ MOVES = [{
     "color4": [0,255,0],
     "color5": [0,0,255],
     "color6": [255,255,0],
-    "symbol1": "\uf0a0",
-    "symbol2": "\uf09f",
-    "symbol3": "\uf0a1",
-    "symbol4": "\uf09e",
+    "symbol1": "\u{1fb71}",
+    "symbol2": "\u{1fb72}",
+    "symbol3": "\u{1fb73}",
+    "symbol4": "\u{1fb74},
     "hide": true
  }, {
     "id": "fontversionindicator",
