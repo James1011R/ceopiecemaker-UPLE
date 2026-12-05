@@ -334,6 +334,9 @@ function cusLoadEdit(moves) {
       if ($("#colour5")[0].checked) {
         $("#color5" + this.id.slice(-1)).val(cur);
       }
+      if ($("#colour6")[0].checked) {
+        $("#color6" + this.id.slice(-1)).val(cur);
+      }
     }
     if (this.id.startsWith("color")) {
       config.color1 = "rgb(" + c11.val() + "," + c12.val() + "," + c13.val() + ")"; //update c1
