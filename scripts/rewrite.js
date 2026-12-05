@@ -100,6 +100,20 @@ function makeSpellSVG () {
       "data-id": config.id
     }, config.symbol3));
   }
+  if (config.color6 && config.symbol4 && !config.noSymbol4) {
+    gTag.insertAdjacentHTML('beforeend', makeSVGTagContent("text", {
+      x: 6,
+      y: 6,
+      "font-family": "'sym-0', 'sym-1', 'sym-2'",
+      "font-size": 9,
+      "text-anchor": "middle",
+      "dominant-baseline": "middle",
+      stroke: "none",
+      fill: config.color6,
+      class: "spell-symbol spell-symbol4",
+      "data-id": config.id
+    }, config.symbol4));
+  }
 
   return container.innerHTML;
 }
@@ -242,6 +256,10 @@ function loadMove(move, noShow) {
   if (!noShow.symbol3) {
     config.color5 = "rgb(" + createColors(move)[4].join(",") + ")";
     config.symbol3 = move.symbol3 ? move.symbol3 : null;
+  }
+  if (!noShow.symbol4) {
+    config.color6 = "rgb(" + createColors(move)[4].join(",") + ")";
+    config.symbol4 = move.symbol4 ? move.symbol4 : null;
   }
 }
 
