@@ -258,7 +258,7 @@ function loadMove(move, noShow) {
     config.symbol3 = move.symbol3 ? move.symbol3 : null;
   }
   if (!noShow.symbol4) {
-    config.color6 = "rgb(" + createColors(move)[4].join(",") + ")";
+    config.color6 = "rgb(" + createColors(move)[5].join(",") + ")";
     config.symbol4 = move.symbol4 ? move.symbol4 : null;
   }
 }
