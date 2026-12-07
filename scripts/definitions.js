@@ -4797,7 +4797,7 @@ PASSIVES = ["Does not block movement.",
     "Combo (When a combo unit acts, change ally combo abilities to their counterparts for 1 turn)"
 ];
 LABELS = {
-    rank: ["Minion", "Champion", "Outcast", "Module", "King"],
+    rank: ["Minion", "Champion", "Token", "Outcast", "Module", "King"],
     faction: ["Basic", "Clan", "Arcane", "Forest", "Hero"],
     rarity: ["Common", "Rare", "Epic", "Legendary", "Mythic", "Common\u200b", "Rare\u200b", "Epic\u200b", "Legendary\u200b", "Mythic\u200b", "Common\u200b\u200b", "Rare\u200b\u200b", "Epic\u200b\u200b", "Legendary\u200b\u200b", "Mythic\u200b\u200b", "Common\u200b\u200b\u200b", "Rare\u200b\u200b\u200b", "Epic\u200b\u200b\u200b", "Legendary\u200b\u200b\u200b", "Mythic\u200b\u200b\u200b", "Common\u200b\u200b\u200b\u200b", "Rare\u200b\u200b\u200b\u200b", "Epic\u200b\u200b\u200b\u200b", "Legendary\u200b\u200b\u200b\u200b", "Mythic\u200b\u200b\u200b\u200b", "Common\u200b\u200b\u200b\u200b\u200b", "Rare\u200b\u200b\u200b\u200b\u200b", "Epic\u200b\u200b\u200b\u200b\u200b", "Legendary\u200b\u200b\u200b\u200b\u200b", "Mythic\u200b\u200b\u200b\u200b\u200b", "#tetgrandestine"]
 }
