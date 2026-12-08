@@ -1274,7 +1274,7 @@ UnitLibrary[Place] = "${DATA.name}${a}";
 D_${DATA.name}${a}.Name = "${DATA.name}${plusses}";
 D_${DATA.name}${a}.Index = Place; Place++;
 D_${DATA.name}${a}.Cost = ${DATA[`${LEVELS[level]}`].cost};
-D_${DATA.name}${a}.Rarity = "${DATA.labels.rarity}";
+D_${DATA.name}${a}.Rarity = "${DATA.labels.rarity.replace(/\u200b/g, "")}";
 D_${DATA.name}${a}.Moves = [${movelist.map(x=>numify(x)+1).join(",")}];
 D_${DATA.name}${a}.MoveTypes = [${movetypes}];${DATA[`${LEVELS[level]}`].passives? `\n` + `D_${DATA.name}${a}.Passive = "${DATA[`${LEVELS[level]}`].passives}";`.replace(/\n/g, "\\n") : ``}
 D_${DATA.name}${a}.Minion = ${DATA.labels.rank == "Minion"?"true":"false"};${bonusnonsense}
